@@ -48,7 +48,7 @@
     "prettier": "^3.0.0",
     "randexp": "^0.5.3",
     "rimraf": "^6.0.0",
-    "rollup": "^4.0.0",
+    "rollup": "^5.0.0",
     "rollup-plugin-auto-external": "^2.0.0",
     "rollup-plugin-node-globals": "^1.4.0",
     "rollup-plugin-typescript2": "^0.37.0",
